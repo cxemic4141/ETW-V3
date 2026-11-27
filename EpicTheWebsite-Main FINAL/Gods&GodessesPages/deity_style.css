@@ -1,0 +1,150 @@
+body {
+        background-color: #fffefd;
+        font-family:'Times New Roman', Times, serif;
+    }
+
+
+    .secondtitle {
+        font-size: 30px;
+        text-align: center;
+        display: block;
+        font-style: italic;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+
+    .homepage {
+    position: relative;
+    height: 50px;
+
+    background-color:#594129;
+    background-size: 50%;
+    }
+    .navbar ul {
+    list-style-type: none;
+    background-color:#594129;
+    padding: 0px;
+    margin: 0px;
+    }
+    .navbar a {
+    color:#ffffff;
+    text-decoration: none;
+    padding: 15px 25px;
+    display: block;
+    text-align: center;
+    }
+    .navbar a:hover {
+    background-color: #594129;
+    }
+    .navbar li{
+    float: left;
+    }
+    .information {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 15px
+    }
+
+    .information div {
+        padding: 15px;
+        border-radius: 10px;
+        min-height: 150px;
+        margin: 40px;
+    }
+
+    .facts,
+    .trivia {
+        grid-column: 1 / -1;
+        border: 2px solid #e6aa52;
+    }
+
+    .relationships {
+        grid-column: 1;
+        border: 2px solid #e6aa52;
+    }
+
+    .beliefs {
+        grid-column: 2;
+        border: 2px solid #e6aa52;
+    }
+
+    .events {
+        grid-column: 1 / -1;
+        display: flex;
+        flex-direction:column;
+        gap: 15px;
+        border: 2px #e6aa52;
+    }
+    .event1,
+    .event2,
+    .event3 {
+        border: 2px solid #e6aa52;
+        padding: 15px;
+        border-radius: 10px;
+        min-height: 150px;
+    }
+
+.portrait{
+    display: block;
+    margin: auto;
+    width: 300px;
+    height: auto;
+    transform: translateY(-50px);
+}
+
+#Aphrodite{
+        background-color: #fecce4;
+        color: #000000;
+}
+
+#Apollo{
+        background-color: #ebc85b;
+        color: #000000;
+}
+
+#Athena{
+        background-color: #6286e4;
+        color: #000000;
+}
+
+#Demeter{
+        background-color: #182d0a;
+        color:#e6aa52;
+}
+
+#Hades{
+        background-color: #151a2f;
+        color:#e6f8ff;
+}
+
+
+
+
+#Cereberus_img{
+    width: 330px;
+    height: 330px;
+    position: absolute;
+    cursor:grab;
+    top: 300px;
+}
+
+
+#Persephone{
+        background-color: #221b41;
+        color:#e6f8ff;
+}
+
+#Poseidon{
+        background-color: #3bc4c1;
+}
+
+#Artemis{
+        background-color: #223517;
+        color:#e6f8ff;
+}
+
+#Ares{
+        background-color: #2a0c0c;
+        color:#e6aa52;
+}
